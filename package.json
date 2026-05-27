@@ -9,9 +9,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@upstash/ratelimit": "^2.0.8",
+    "@vercel/kv": "^3.0.0",
+    "mammoth": "^1.6.0",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "mammoth": "^1.6.0"
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.1",
